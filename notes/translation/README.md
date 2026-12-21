@@ -26,4 +26,7 @@ Where the rendering knowingly differs from three or four of the translations, a 
 ## Open decisions for the owner
 
 1. **The verb *ittaqā* with Allah as its object** (from 2:41 on). The choices are "guard yourselves [against] Allah", "be mindful of Allah" or "fear Allah". The pilot uses "guard" because the root means "to shield", and it keeps 2:2, 2:21 and 2:24 consistent.
-2. **Whether to add it to Ponder** as a third option on the translation toggle, after the review.
+## Decided
+
+- **2026-12-21: batches, read as they come.** The owner wants to read the Quran chunk by chunk as the translation grows, not all at once: "The ultimate goal is for me to read, understand, and ponder over things."
+- **In Ponder as "Literal",** a third option beside Khattab and Saheeh. Ayat not yet translated fall back to Saheeh, with a muted line saying so. The notes show under each ayah. To update Ponder after a batch, copy `claude.json` and `claude-notes.json` into ponder's `data/raw/`, then run `node scripts/build-quran.mjs`.
