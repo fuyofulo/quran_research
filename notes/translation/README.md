@@ -26,6 +26,7 @@ Where the rendering knowingly differs from three or four of the translations, a 
 ## Open decisions for the owner
 
 1. **The verb *ittaqā* with Allah as its object** (from 2:41 on). The choices are "guard yourselves [against] Allah", "be mindful of Allah" or "fear Allah". The pilot uses "guard" because the root means "to shield", and it keeps 2:2, 2:21 and 2:24 consistent.
+
 ## Decided
 
 - **2026-12-21: batches, read as they come.** The owner wants to read the Quran chunk by chunk as the translation grows, not all at once: "The ultimate goal is for me to read, understand, and ponder over things."
