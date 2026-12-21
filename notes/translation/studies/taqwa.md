@@ -1,6 +1,10 @@
-# Taqwā: keeping a shield up
+---
+title: "Taqwā: keeping a shield up"
+summary: Why ittaqā, muttaqīn and taqwā are rendered "guard", and what the four translations do with the word instead.
+ayat: 2:2, 2:21, 2:24
+---
 
-A word study for the Literal translation. It explains why *ittaqā*, *muttaqīn* and *taqwā* are rendered "guard", and what the four reference translations do with the word instead.
+This study explains why *ittaqā*, *muttaqīn* and *taqwā* are rendered "guard", and what the four reference translations do with the word instead.
 
 English quotes are labelled with the translation they come from (Saheeh, Khattab, Pickthall or Arberry), or marked "Literal" for this project's rendering.
 

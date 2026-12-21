@@ -22,7 +22,7 @@ This glossary covers the pilot only: al-Fātiḥa and al-Baqara 2:1–40. Before
 |---|---|---|---|
 | ءَامَنَ / مُؤۡمِن | ʾmn | believe / believer | |
 | كَفَرَ / كَافِر | kfr | disbelieve / disbeliever | The root means "to cover". All four agree on "disbelieve". |
-| ٱتَّقَى / مُتَّقِين | wqy | guard oneself / those who guard themselves | The root means "to guard or shield". With no object (2:2): "those who guard themselves", with no object added. With the Fire: "guard yourselves against the Fire" (2:24). With Allah: "guard yourselves [against] Allah". *Taqwā*: "guarding". **Decided by the owner, 2026-12-21:** keep the picture and don't supply an object the Arabic doesn't give. See [words/taqwa.md](words/taqwa.md). |
+| ٱتَّقَى / مُتَّقِين | wqy | guard oneself / those who guard themselves | The root means "to guard or shield". With no object (2:2): "those who guard themselves", with no object added. With the Fire: "guard yourselves against the Fire" (2:24). With Allah: "guard yourselves [against] Allah". *Taqwā*: "guarding". **Decided by the owner, 2026-12-21:** keep the picture and don't supply an object the Arabic doesn't give. See [studies/taqwa.md](studies/taqwa.md). |
 | يَقِين / يُوقِنُونَ | yqn | be certain | |
 | غَيۡب | ghyb | the unseen | |
 | رَيۡب | ryb | doubt | |
