@@ -1,0 +1,29 @@
+# A close-to-the-Arabic translation (AI rendering)
+
+This is an English rendering of the Quran made directly from the Arabic, keeping as close to it as English allows. It is meant to sit beside Saheeh and Khattab as a third reading. It is **not** a scholarly translation: treat it as a reading aid, and trust the Arabic over it.
+
+| File | What it is |
+|---|---|
+| `data/translations/claude.json` | The rendering. Same schema as the other translations (`ayahs` keyed `"s:a"`). |
+| `data/translations/claude-notes.json` | Short notes on ayat that can be read two ways, or where the rendering departs from the four. |
+| `notes/translation/style-guide.md` | The rules, including the owner's four-translation rule. |
+| `notes/translation/glossary.md` | One English word for each key Arabic word. |
+| `scripts/check_translation.py` | Structure, note and divergence checks against the four translations. |
+
+## Status
+
+**Pilot (2026-12-21): al-Fātiḥa (1:1–7) and al-Baqara 2:1–40, 47 ayat, 25 notes.** It is waiting for the owner's review before the full run.
+
+The checker ran `python3 scripts/check_translation.py --range 1:1-2:40`:
+
+- **Structure and notes: clean.** All 47 ayat are present, the brackets balance, and every Arabic phrase quoted in a note occurs in its ayah.
+- **Divergence: no ayah departs in meaning from all four translations.** Only one ayah falls below the 0.45 overlap threshold: 2:1, the letters *Alif Lām Mīm*, where the low score comes from transliteration. 23 ayat use a word that none of the four uses. Each of those is either a glossary choice or plain wording:
+  - Glossary choices: *All-Merciful / Ever-Merciful*, *guard themselves*, *successor*, *Ever-Turning*, *the defiant*, *hold in awe*, *enjoyment*, *darknesses*, *structure*.
+  - Plain wording: *mute*, *try*, *show*, *among*.
+
+Where the rendering knowingly differs from three or four of the translations, a note gives the Arabic reason. Those ayat are 1:7, 2:2, 2:22, 2:26, 2:30 and 2:37. Where the Arabic allows two readings and all four agree on one, the rendering follows the four and notes the other: 2:2, 2:10, 2:23 and 2:34.
+
+## Open decisions for the owner
+
+1. **The verb *ittaqā* with Allah as its object** (from 2:41 on). The choices are "guard yourselves [against] Allah", "be mindful of Allah" or "fear Allah". The pilot uses "guard" because the root means "to shield", and it keeps 2:2, 2:21 and 2:24 consistent.
+2. **Whether to add it to Ponder** as a third option on the translation toggle, after the review.
