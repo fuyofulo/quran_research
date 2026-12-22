@@ -4,7 +4,7 @@ summary: How the Literal rendering of al-Fātiḥa's last ayah differs from the 
 ayat: 1:7
 ---
 
-English quotes are labelled with the translation they come from, or marked "Literal" for this project's rendering.
+English quotes are labelled with the translation they come from, or marked "Literal".
 
 ## The ayah in five translations
 
@@ -23,7 +23,7 @@ English quotes are labelled with the translation they come from, or marked "Lite
 - Saheeh puts "[Your]" in brackets, which admits it was added;
 - Khattab, Pickthall and Arberry build it into the sentence.
 
-The Literal rendering leaves it unnamed, following the rule "keep the picture" (see the study on *taqwā*).
+Literal leaves it unnamed, as the Arabic does.
 
 The rest is small:
 
@@ -43,8 +43,6 @@ Favour is tied directly to Allah. The anger is left without a doer. Readers have
 ## It does not mean "angry people"
 
 *Al-maghḍūbi ʿalayhim* has two parts. *Maghḍūb* is passive, the receiving end of anger. *ʿAlayhim* is "upon them". So these are people anger is upon, not people who feel it. Someone who feels anger is *ghaḍbān*, a word the Quran uses for Musa (7:150, 20:86). The ayah leaves out whose anger it is, but not which side of it these people are on.
-
-An earlier version of the Literal rendering said "those under anger". It was changed because that can be heard as "people in the grip of anger".
 
 ## Who anger is upon
 
@@ -105,7 +103,7 @@ The root means to lose the way. You can be astray because you were never shown t
 
 ## Putting the two together
 
-**The tradition's answer.** A well-known hadith identifies "those anger is upon" as the Jews and "those astray" as the Christians. That comes from the tradition, which is outside what this research treats as evidence. The Quran does apply anger to some of the Children of Israel (2:61, 3:112) and straying to some People of the Book (5:77). But its own categories are wider, as the tables show, and 1:7 itself names no group.
+**The tradition's answer.** A well-known hadith identifies "those anger is upon" as the Jews and "those astray" as the Christians. That comes from the tradition, not from the Quran. The Quran does apply anger to some of the Children of Israel (2:61, 3:112) and straying to some People of the Book (5:77). But its own categories are wider, as the tables show, and 1:7 itself names no group.
 
 **What the text suggests (an interpretive reading):** the two terms describe two ways of leaving the path, not two nations.
 

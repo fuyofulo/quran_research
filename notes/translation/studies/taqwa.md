@@ -6,7 +6,7 @@ ayat: 2:2, 2:21, 2:24
 
 This study explains why *ittaqā*, *muttaqīn* and *taqwā* are rendered "guard", and what the four reference translations do with the word instead.
 
-English quotes are labelled with the translation they come from (Saheeh, Khattab, Pickthall or Arberry), or marked "Literal" for this project's rendering.
+English quotes are labelled with the translation they come from (Saheeh, Khattab, Pickthall or Arberry), or marked "Literal".
 
 ## The root: w-q-y, "to shield"
 
@@ -96,13 +96,7 @@ Saheeh writes "the clothing of righteousness". Set beside the garments in 16:81 
 - The Quran says the only protector from Allah is not found apart from Allah: "they will not have from Allah any protector (*wāq*)" (13:34, Saheeh). That is the same root. So guarding yourself *against* Allah may mean taking shelter *with* Him.
 - One common reading is "guard yourselves against His displeasure or His punishment". That is a conclusion, like the four translations' conclusions. The Arabic object is simply Allah.
 
-## The rendering decision
-
-Decided on 2026-12-21: **keep "guard" everywhere, including with Allah as the object.** The reason:
-
-> "We should stick to the literal translation as much as we can because that's the only way we will keep the picture. Then we can ponder upon it and we can come to conclusions, like these translations have come to a conclusion themselves, picking their own object and shield."
-
-So the Literal translation uses these renderings:
+## How Literal words it
 
 - *muttaqīn*: "those who guard themselves" (no object added);
 - *ittaqū al-nār*: "guard yourselves against the Fire";

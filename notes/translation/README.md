@@ -8,7 +8,7 @@ This is an English rendering of the Quran made directly from the Arabic, keeping
 | `data/translations/claude-notes.json` | Short notes on ayat that can be read two ways, or where the rendering departs from the four. |
 | `notes/translation/style-guide.md` | The rules, including the four-translation rule. |
 | `notes/translation/glossary.md` | One English word for each key Arabic word. |
-| `notes/translation/studies/` | Studies: longer explanations of a word or an ayah, such as why a key word is rendered as it is and what the four translations do instead. Each has front matter (`title`, `summary`, `ayat`). Ponder shows them in its Studies section and links them from those ayat. |
+| `notes/translation/studies/` | Studies: longer explanations of a word or an ayah, such as why a key word is rendered as it is and what the four translations do instead. Each has front matter (`title`, `summary`, `ayat`). They are reading material about the Quran only: decisions, rules, wording history and other working notes go in this README or the style guide, never in a study. Ponder shows them in its Studies section and links them from those ayat. |
 | `scripts/check_translation.py` | Structure, note and divergence checks against the four translations. |
 
 ## Status
