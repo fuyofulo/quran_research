@@ -6,14 +6,14 @@ This is an English rendering of the Quran made directly from the Arabic, keeping
 |---|---|
 | `data/translations/claude.json` | The rendering. Same schema as the other translations (`ayahs` keyed `"s:a"`). |
 | `data/translations/claude-notes.json` | Short notes on ayat that can be read two ways, or where the rendering departs from the four. |
-| `notes/translation/style-guide.md` | The rules, including the owner's four-translation rule. |
+| `notes/translation/style-guide.md` | The rules, including the four-translation rule. |
 | `notes/translation/glossary.md` | One English word for each key Arabic word. |
 | `notes/translation/studies/` | Studies: longer explanations of a word or an ayah, such as why a key word is rendered as it is and what the four translations do instead. Each has front matter (`title`, `summary`, `ayat`). Ponder shows them in its Studies section and links them from those ayat. |
 | `scripts/check_translation.py` | Structure, note and divergence checks against the four translations. |
 
 ## Status
 
-**Pilot (2026-12-21): al-Fātiḥa (1:1–7) and al-Baqara 2:1–40, 47 ayat, 25 notes.** It is waiting for the owner's review before the full run.
+**Pilot (2026-12-21): al-Fātiḥa (1:1–7) and al-Baqara 2:1–40, 47 ayat, 25 notes.** It is waiting for review before the full run.
 
 The checker ran `python3 scripts/check_translation.py --range 1:1-2:40`:
 
@@ -24,13 +24,13 @@ The checker ran `python3 scripts/check_translation.py --range 1:1-2:40`:
 
 Where the rendering knowingly differs from three or four of the translations, a note gives the Arabic reason. Those ayat are 1:7, 2:2, 2:22, 2:26, 2:30 and 2:37. Where the Arabic allows two readings and all four agree on one, the rendering follows the four and notes the other: 2:2, 2:10, 2:23 and 2:34.
 
-## Open decisions for the owner
+## Open decisions
 
 None right now.
 
 ## Decided
 
-- **2026-12-21: keep the picture.** *Ittaqā* is "guard" everywhere, including "guard yourselves [against] Allah". The owner's reason: "We should stick to the literal translation as much as we can because that's the only way we will keep the picture. Then we can ponder upon it and we can come to conclusions, like these translations have come to a conclusion themselves, picking their own object and shield." This applies to the whole translation: where the Arabic leaves something open, the rendering leaves it open too, and a note gives the readings. See [studies/taqwa.md](studies/taqwa.md).
+- **2026-12-21: keep the picture.** *Ittaqā* is "guard" everywhere, including "guard yourselves [against] Allah". The reason: "We should stick to the literal translation as much as we can because that's the only way we will keep the picture. Then we can ponder upon it and we can come to conclusions, like these translations have come to a conclusion themselves, picking their own object and shield." This applies to the whole translation: where the Arabic leaves something open, the rendering leaves it open too, and a note gives the readings. See [studies/taqwa.md](studies/taqwa.md).
 
-- **2026-12-21: batches, read as they come.** The owner wants to read the Quran chunk by chunk as the translation grows, not all at once: "The ultimate goal is for me to read, understand, and ponder over things."
+- **2026-12-21: batches, read as they come.** The Quran is to be read chunk by chunk as the translation grows, not all at once: "The ultimate goal is for me to read, understand, and ponder over things."
 - **In Ponder as "Literal",** a third option beside Khattab and Saheeh. Ayat not yet translated fall back to Saheeh, with a muted line saying so. The notes show under each ayah. To update Ponder after a batch, copy `claude.json` and `claude-notes.json` into ponder's `data/raw/`, then run `node scripts/build-quran.mjs`.

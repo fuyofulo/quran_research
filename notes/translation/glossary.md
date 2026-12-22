@@ -1,6 +1,6 @@
 # Glossary: one Arabic word, one English word
 
-This glossary covers the pilot only: al-Fātiḥa and al-Baqara 2:1–40. Before the full run it will be extended to every key root, and the owner will review it.
+This glossary covers the pilot only: al-Fātiḥa and al-Baqara 2:1–40. Before the full run it will be extended to every key root, and reviewed.
 
 **How to read it.** The **Rendering** column is the fixed English. The last column gives the reason for the choice, or an alternative the reader should keep in mind. Where the rendering differs from the four translations, the reason is the Arabic.
 
@@ -8,7 +8,7 @@ This glossary covers the pilot only: al-Fātiḥa and al-Baqara 2:1–40. Before
 
 | Arabic | Root | Rendering | Why / note |
 |---|---|---|---|
-| ٱللَّه | ʾlh | Allah | The owner's usage. |
+| ٱللَّه | ʾlh | Allah | Kept as the name. |
 | رَبّ | rbb | Lord | |
 | ٱلرَّحۡمَٰن | rḥm | the All-Merciful | *Faʿlān* form: mercy at its fullest. Kept distinct from raḥīm. |
 | ٱلرَّحِيم | rḥm | the Ever-Merciful | *Faʿīl* form: mercy as a lasting quality. |
@@ -22,7 +22,7 @@ This glossary covers the pilot only: al-Fātiḥa and al-Baqara 2:1–40. Before
 |---|---|---|---|
 | ءَامَنَ / مُؤۡمِن | ʾmn | believe / believer | |
 | كَفَرَ / كَافِر | kfr | disbelieve / disbeliever | The root means "to cover". All four agree on "disbelieve". |
-| ٱتَّقَى / مُتَّقِين | wqy | guard oneself / those who guard themselves | The root means "to guard or shield". With no object (2:2): "those who guard themselves", with no object added. With the Fire: "guard yourselves against the Fire" (2:24). With Allah: "guard yourselves [against] Allah". *Taqwā*: "guarding". **Decided by the owner, 2026-12-21:** keep the picture and don't supply an object the Arabic doesn't give. See [studies/taqwa.md](studies/taqwa.md). |
+| ٱتَّقَى / مُتَّقِين | wqy | guard oneself / those who guard themselves | The root means "to guard or shield". With no object (2:2): "those who guard themselves", with no object added. With the Fire: "guard yourselves against the Fire" (2:24). With Allah: "guard yourselves [against] Allah". *Taqwā*: "guarding". **Decided 2026-12-21:** keep the picture and don't supply an object the Arabic doesn't give. See [studies/taqwa.md](studies/taqwa.md). |
 | يَقِين / يُوقِنُونَ | yqn | be certain | |
 | غَيۡب | ghyb | the unseen | |
 | رَيۡب | ryb | doubt | |

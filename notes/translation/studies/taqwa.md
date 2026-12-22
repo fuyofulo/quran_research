@@ -98,7 +98,7 @@ Saheeh writes "the clothing of righteousness". Set beside the garments in 16:81 
 
 ## The rendering decision
 
-Decided by the owner on 2026-12-21: **keep "guard" everywhere, including with Allah as the object.** The owner's reason:
+Decided on 2026-12-21: **keep "guard" everywhere, including with Allah as the object.** The reason:
 
 > "We should stick to the literal translation as much as we can because that's the only way we will keep the picture. Then we can ponder upon it and we can come to conclusions, like these translations have come to a conclusion themselves, picking their own object and shield."
 
