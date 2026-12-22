@@ -28,7 +28,7 @@ Every ayah is compared against all four translations.
    - **Keep the picture** (the owner's rule, 2026-12-21). Render the root's concrete image ("guard", "shield") rather than a translator's conclusion about it ("mindful", "pious", "God-fearing"). Never supply an object, a reason or an addressee the Arabic leaves open; the reader should be able to reach their own conclusion. Where the four translations each pick a different conclusion, a note names them. Model: [studies/taqwa.md](studies/taqwa.md).
 3. **Emphasis particles stay.** إِنَّ is "Indeed". أَلَآ is "Truly". لَ before a verb or noun is "surely". The repeated pronoun هُمُ / أَنتَ is kept ("those — they are the successful"; "You — You are the Knowing").
 4. **Keep number where English can bear it.** ظُلُمَٰت is "darknesses". The dual is not forced into English; a note marks it where it matters (2:35-36).
-5. **Passives stay passive.** When the Arabic names no agent, neither does the rendering. In 1:7, ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ is "those under anger", not "those You are angry with".
+5. **Passives stay passive.** When the Arabic names no agent, neither does the rendering. In 1:7, ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ is "those anger is upon", not "those You are angry with". The English must also keep who is on the receiving end: "those under anger" was dropped (2026-12-22) because it can be heard as "angry people".
 6. **Name and pronouns.** Use "Allah" (the owner's usage), "your Lord" for رَبّ, and capitalized He/Him/You for God.
 7. **Plain modern English.** No thee or thou.
 8. **One Arabic word, one English word.** Each key root keeps one rendering everywhere; see `glossary.md`. If the English changes, the reader should be able to trust that the Arabic changed.
