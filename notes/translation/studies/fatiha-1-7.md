@@ -1,6 +1,6 @@
 ---
 title: "Those anger is upon, those astray (1:7)"
-summary: How the Literal rendering of al-Fātiḥa's last ayah differs from the four translations, who the Quran itself says anger is upon and who is astray, and whether anger is a bad emotion.
+summary: How the Literal rendering of al-Fātiḥa's last ayah differs from the four translations, whose anger it is, who the Quran itself says it is upon and who is astray, and whether anger is a bad emotion.
 ayat: 1:7
 ---
 
@@ -18,7 +18,7 @@ English quotes are labelled with the translation they come from, or marked "Lite
 | Pickthall | …Not the (path) of those who earn **Thine** anger nor of those who go astray. |
 | Arberry | …not of those against whom **Thou art wrathful**, nor of those who are astray. |
 
-**The one real difference is whose anger it is.** *Al-maghḍūb ʿalayhim* is passive: "those on whom anger has come". The Arabic doesn't say whose anger. All four translations add "Your" or "You":
+**The one real difference is whose anger it is.** *Al-maghḍūb ʿalayhim* is passive: "those on whom anger has come". The Arabic doesn't say whose anger. All four translations add "Your" or "You", and the rest of the Quran supports them (see "Whose anger is it?" below). But the word isn't in this ayah:
 
 - Saheeh puts "[Your]" in brackets, which admits it was added;
 - Khattab, Pickthall and Arberry build it into the sentence.
@@ -44,21 +44,35 @@ Favour is tied directly to Allah. The anger is left without a doer. Readers have
 
 *Al-maghḍūbi ʿalayhim* has two parts. *Maghḍūb* is passive, the receiving end of anger. *ʿAlayhim* is "upon them". So these are people anger is upon, not people who feel it. Someone who feels anger is *ghaḍbān*, a word the Quran uses for Musa (7:150, 20:86). The ayah leaves out whose anger it is, but not which side of it these people are on.
 
+## Whose anger is it?
+
+**Allah's.** 1:7 doesn't say so, but the rest of the Quran makes it clear.
+
+The root *ghaḍab* occurs 23 times outside 1:7. Five are about a human being angry. In the other 18, anger falls on people, and it is Allah's:
+
+- **15 name Him:** "anger from Allah" (2:61, 3:112, 8:16, 16:106), "from your Lord" or "from their Lord" (7:71, 7:152, 20:86), "My anger" (twice in 20:81), "the wrath of Allah" (24:9), and Allah as the one who is angry (4:93, 5:60, 48:6, 58:14, 60:13).
+- **Three don't, but the context points to Him:** "wrath upon wrath" (twice in 2:90), for rejecting "what Allah has revealed"; and 42:16, right after "with their Lord".
+
+The closest match to 1:7 is a phrase that comes in 4:93, 48:6, 58:14 and 60:13: *ghaḍiba Allāhu ʿalayhim*, "Allah became angry upon them" (*ʿalayhi*, "upon him", in 4:93). 1:7 has the same verb and the same "upon them", turned passive, with the name left out. When a human is angry, the Quran never uses this root with "upon" someone. It only describes the person as angry.
+
+So the meaning is settled by the rest of the Quran, and the silence is still there in the wording. The person praying says "**You** have favoured" to Allah, but doesn't say "**Your** anger". Why it is worded that way is something to ponder.
+
 ## Who anger is upon
 
-The root ghaḍab (anger) occurs 24 times. Five of those are about a human being angry (see the next section). Apart from 1:7 itself, here is who the rest fall on, in the Quran's own words (Saheeh):
+Here is who those 18 fall on, in the Quran's own words (Saheeh):
 
 | Ayah | Who |
 |---|---|
-| 2:61, 2:90, 3:112 | Children of Israel, "because they [repeatedly] disbelieved in the signs of Allah and killed the prophets" |
+| 2:61, 3:112 | those among the Children of Israel and the People of the Book who "[repeatedly] disbelieved in the signs of Allah and killed the prophets without right" (2:61) |
+| 2:90 | those who "disbelieve in what Allah has revealed through [their] outrage that Allah would send down His favor upon whom He wills" |
 | 7:152 | "those who took the calf [for worship]", after seeing the sea split |
 | 16:106 | whoever "disbelieves in Allah after his belief" and willingly "open[s] their breasts to disbelief" (not someone forced while their heart stays at rest in faith) |
 | 42:16 | "those who argue concerning Allah after He has been responded to" |
 | 48:6 | hypocrites and idol-worshippers, "those who assume about Allah an assumption of evil nature" |
 | 4:93 | whoever kills a believer intentionally |
 | 8:16 | whoever turns his back and flees on the day of battle |
-| 24:9 | a spouse who swears a false oath in the case of the oath of accusation (*liʿān*) |
-| 5:60, 7:71, 58:14, 60:13, 20:81 | particular peoples, or a warning: "lest My anger should descend upon you" |
+| 24:9 | a wife accused of adultery who swears that her husband is lying, if he was telling the truth |
+| 5:60, 7:71, 58:14, 60:13, 20:81, 20:86 | particular peoples, or a warning: "lest My anger should descend upon you" |
 
 **The pattern (an interpretive reading of the list):** anger almost always comes *after knowledge*. The words keep returning: "after his belief", "after He has been responded to", people who had seen the signs, people who had seen the sea. They knew and turned away anyway, or did a deliberate, knowing wrong, like murder, desertion or a false oath. Some of these are Muslims (4:93, 8:16, 24:9). It isn't only an outside group.
 
